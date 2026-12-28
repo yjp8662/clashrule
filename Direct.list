@@ -243,9 +243,14 @@ DOMAIN-SUFFIX,meitustat.com
 DOMAIN-SUFFIX,meipai.com
 
 #个人网址
+# tjzhhz.top 个人域名（DSH 手机端远程入口，DDNS）
 DOMAIN-SUFFIX,tjzhhz.top
-DOMAIN-SUFFIX,yjp8662.iok.la
+# yjp8662.top 个人主域名（NAS/Lucky 各子域名，DDNS）
 DOMAIN-SUFFIX,yjp8662.top
+# 7783.cc.cd 个人服务域名
+DOMAIN-SUFFIX,7783.cc.cd
+# 其他个人动态域名
+DOMAIN-SUFFIX,yjp8662.iok.la
 DOMAIN-SUFFIX,u1628854n8.iask.in
 
 # LeTV 乐视
