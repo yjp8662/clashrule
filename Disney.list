@@ -1,9 +1,3 @@
-DOMAIN,cdn.registerdisney.go.com
-DOMAIN,disney.api.edge.bamgrid.com
-DOMAIN,disney.connections.edge.bamgrid.com
-DOMAIN,disney.content.edge.bamgrid.com
-DOMAIN,disney.playback.edge.bamgrid.com
-DOMAIN,playback-certs.bamgrid.com
 DOMAIN-SUFFIX,disneyplus.com
 DOMAIN-SUFFIX,disney-plus.net
 DOMAIN-SUFFIX,disneystreaming.com

@@ -42,7 +42,6 @@ IP-CIDR,219.146.1.66/32,no-resolve
 # 国内DNS
 DOMAIN-SUFFIX,dns.alidns.com
 DOMAIN-SUFFIX,doh.pub
-IP-CIDR,219.146.1.66/32,no-resolve
 IP-CIDR,219.147.1.66/32,no-resolve
 IP-CIDR,119.29.29.29/32,no-resolve
 IP-CIDR,223.5.5.5/32,no-resolve
@@ -114,7 +113,6 @@ DOMAIN-SUFFIX,bcebos.com
 DOMAIN-SUFFIX,bdimg.com
 DOMAIN-SUFFIX,bdstatic.com
 DOMAIN-SUFFIX,bdurl.net
-DOMAIN-SUFFIX,hao123.com
 DOMAIN-SUFFIX,hao123img.com
 DOMAIN-SUFFIX,jomodns.com
 DOMAIN-SUFFIX,yunjiasu-cdn.net
@@ -242,17 +240,6 @@ DOMAIN-SUFFIX,meitudata.com
 DOMAIN-SUFFIX,meitustat.com
 DOMAIN-SUFFIX,meipai.com
 
-#个人网址
-# tjzhhz.top 个人域名（DSH 手机端远程入口，DDNS）
-DOMAIN-SUFFIX,tjzhhz.top
-# yjp8662.top 个人主域名（NAS/Lucky 各子域名，DDNS）
-DOMAIN-SUFFIX,yjp8662.top
-# 7783.cc.cd 个人服务域名
-DOMAIN-SUFFIX,7783.cc.cd
-# 其他个人动态域名
-DOMAIN-SUFFIX,yjp8662.iok.la
-DOMAIN-SUFFIX,u1628854n8.iask.in
-
 # LeTV 乐视
 DOMAIN-SUFFIX,le.com
 DOMAIN-SUFFIX,lecloud.com
@@ -337,7 +324,6 @@ DOMAIN-SUFFIX,qq.com
 DOMAIN-SUFFIX,qqmail.com
 DOMAIN-SUFFIX,qqurl.com
 DOMAIN-SUFFIX,smtcdns.com
-DOMAIN-SUFFIX,smtcdns.net
 DOMAIN-SUFFIX,soso.com
 DOMAIN-SUFFIX,tencent-cloud.net
 DOMAIN-SUFFIX,tencent.com
@@ -395,6 +381,7 @@ DOMAIN-SUFFIX,51cto.com
 DOMAIN-SUFFIX,51job.com
 DOMAIN-SUFFIX,51jobcdn.com
 DOMAIN-SUFFIX,56.com
+DOMAIN-SUFFIX,7783.cc.cd
 DOMAIN-SUFFIX,8686c.com
 DOMAIN-SUFFIX,abchina.com
 DOMAIN-SUFFIX,abercrombie.com
@@ -567,6 +554,7 @@ DOMAIN-SUFFIX,suning.com
 DOMAIN-SUFFIX,synology.com
 DOMAIN-SUFFIX,taihe.com
 DOMAIN-SUFFIX,th-sjy.com
+DOMAIN-SUFFIX,tjzhhz.top
 DOMAIN-SUFFIX,tianqi.com
 DOMAIN-SUFFIX,tianqistatic.com
 DOMAIN-SUFFIX,tianyancha.com
@@ -579,6 +567,7 @@ DOMAIN-SUFFIX,ttmeiju.com
 DOMAIN-SUFFIX,tudou.com
 DOMAIN-SUFFIX,tuniu.com
 DOMAIN-SUFFIX,tuniucdn.com
+DOMAIN-SUFFIX,u1628854n8.iask.in
 DOMAIN-SUFFIX,umengcloud.com
 DOMAIN-SUFFIX,upyun.com
 DOMAIN-SUFFIX,uxengine.net
@@ -610,6 +599,8 @@ DOMAIN-SUFFIX,yihaodianimg.com
 DOMAIN-SUFFIX,yinxiang.com
 DOMAIN-SUFFIX,yinyuetai.com
 DOMAIN-SUFFIX,yixia.com
+DOMAIN-SUFFIX,yjp8662.iok.la
+DOMAIN-SUFFIX,yjp8662.top
 DOMAIN-SUFFIX,ys168.com
 DOMAIN-SUFFIX,yuewen.com
 DOMAIN-SUFFIX,yy.com
